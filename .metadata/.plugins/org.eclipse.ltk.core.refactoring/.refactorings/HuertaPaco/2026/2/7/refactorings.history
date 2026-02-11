@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;GECC.Hortalizas&apos; to &apos;Hortaliza&apos;&#x0D;&#x0A;- Original project: &apos;HuertaPaco&apos;&#x0D;&#x0A;- Original element: &apos;GECC.Hortalizas&apos;&#x0D;&#x0A;- Renamed element: &apos;GECC.Hortaliza&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Hortalizas&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;GECC{Hortalizas.java[Hortalizas" matchStrategy="1" name="Hortaliza" qualified="false" references="true" similarDeclarations="false" stamp="1770715784919" textual="false" version="1.0"/>
+</session>

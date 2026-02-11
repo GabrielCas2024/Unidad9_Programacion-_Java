@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+C:\Users\gabri\OneDrive\Documentos\U-TAD Clases\Programacion\Ejercicios_En_Clase\2025-2026\ExamenU9GabrielCastillo\.metadata\.plugins\org.eclipse.jdt.core
+3902974766.index
+1865797976.index
+2615783914.index
